@@ -1,7 +1,7 @@
 Package: mixtur
 Title: Modelling Continuous Report Visual Short-Term Memory Studies
-Version: 1.2.1
-Date: 2023-04-06
+Version: 1.2.2
+Date: 2025-07-19
 Authors@R: c(
     person(
         given = "Jim", 
@@ -20,6 +20,12 @@ Authors@R: c(
         given = "Ed D. J.",
         family = "Berry",
         role = c("ctb")
+    ), 
+    person(
+        given = "Vencislav", 
+        family = "Popov", 
+        role = c("ctb"), 
+        comment = c(ORCID = "0000-0002-8073-4199")
     ))
 Description: A set of utility functions for analysing and modelling data from 
     continuous report short-term memory experiments using either the 2-component
@@ -34,15 +40,16 @@ LazyData: true
 URL: https://github.com/JimGrange/mixtur
 BugReports: https://github.com/JimGrange/mixtur/issues
 Encoding: UTF-8
-RoxygenNote: 7.2.1
+RoxygenNote: 7.3.2
 Copyright: Some functions have been adapted from Matlab code written by
         Paul Bays (https://bayslab.com) published under GNU General
         Public License.
 NeedsCompilation: no
-Packaged: 2023-04-06 10:15:16 UTC; jimgrange
-Author: Jim Grange [aut, cre] (<https://orcid.org/0000-0002-8352-8390>),
-  Stuart B. Moore [aut] (<https://orcid.org/0000-0002-0747-9304>),
-  Ed D. J. Berry [ctb]
+Packaged: 2025-07-21 08:58:28 UTC; jimgrange
+Author: Jim Grange [aut, cre] (ORCID: <https://orcid.org/0000-0002-8352-8390>),
+  Stuart B. Moore [aut] (ORCID: <https://orcid.org/0000-0002-0747-9304>),
+  Ed D. J. Berry [ctb],
+  Vencislav Popov [ctb] (ORCID: <https://orcid.org/0000-0002-8073-4199>)
 Maintainer: Jim Grange <grange.jim@gmail.com>
 Repository: CRAN
-Date/Publication: 2023-04-06 11:00:02 UTC
+Date/Publication: 2025-07-21 12:30:01 UTC
